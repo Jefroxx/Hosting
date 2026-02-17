@@ -1,0 +1,51 @@
+@import url(fonts.css);
+
+html {
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    position:fixed;
+    background-color: white;
+    height: 70px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+.navbar-content{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    max-width: 1200px;   
+    margin: 0 auto;            
+    padding-left: clamp(2rem, 5vw, 6rem);
+    padding-right: clamp(2rem, 5vw, 6rem);
+}
+#logo{
+    height: 3rem;
+}
+.nav-options{
+    margin: 0 auto;
+    display: flex;
+    gap: 3rem;
+    font-family: 'Raleway', serif;
+    font-weight: 500;
+}
+.nav-options a {
+    color: #916d4e;
+    text-decoration: none; 
+    margin: 0 1rem;
+    cursor: pointer;
+}
+
+.nav-options a:hover {
+    color: #959086;
+}
+
+#hero-section{
+    scroll-margin-top: 80px;
+}

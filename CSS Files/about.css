@@ -1,0 +1,137 @@
+.about-section{
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    background-color: #916d4e; 
+    padding: 4rem; 
+}
+
+.about-section #about-me{
+    display: flex;
+    align-items: end;
+    text-align: end;
+    gap: 0.5rem;
+}
+.about-section #about-text{
+    font-family: "Raleway", sans-serif;
+    font-weight: bolder;
+    color: white;
+    margin: 0rem;
+    font-size: 90px;
+}
+.about-section #period{
+    padding-bottom: 1.3rem;
+}
+
+.about-section #description{
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.about-section #desc-text{
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    color: white;
+    font-size: 23px;
+    margin: 0rem;
+
+}
+
+.skills{
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.skills #skill-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #3F3E3B;
+    opacity: 80%;
+    border-radius: 40px;
+}
+
+.skills h1{
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.skills p{
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    font-size: 23px;
+}
+
+@media (max-width: 1024px) {
+
+    /* Center the whole about section */
+    .about-section {
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Center the About Me title row */
+    #about-me {
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* Center description */
+    #description {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Remove the rectangle */
+    #rectangle {
+        display: none;
+    }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 2rem;          /* reduce padding */
+        align-items: center;
+        text-align: center;
+    }
+
+    #about-me {
+        justify-content: center;
+        text-align: center;
+    }
+
+    #about-text {
+        font-size: 50px;        /* shrink big 90px title */
+    }
+
+    #description {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #desc-text {
+        font-size: 18px;
+    }
+
+    /* Remove rectangle on mobile too */
+    #rectangle {
+        display: none;
+    }
+
+}

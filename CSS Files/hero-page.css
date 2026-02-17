@@ -1,0 +1,137 @@
+@import url(fonts.css);
+
+.background{
+    background-image: url('../Images/Vector.png');
+    background-repeat: no-repeat;     
+    background-position: start; 
+    background-size: 86% 100%;      
+    width: 100%;                      
+    height: 100vh;                     
+    position: absolute;              
+    top: 0;
+    left: 0;
+    z-index: -2;   
+    margin-top: 2rem;
+    
+}
+
+body {
+    overflow-x: hidden;
+}
+.hero-page{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3rem;
+    width: 100%;
+    /* border: solid 4px black; */
+}
+
+.middle-design{
+    /* border: solid 4px black; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0.2%;
+}
+
+.middle-design #name-logo{
+    display: none;
+}
+
+.middle-design #hello{
+    font-family: "Raleway", sans-serif;
+    font-size: 4rem;
+    font-style: italic;
+    background-color: #916d4e;
+    color: #ffffff;
+    display: inline-block; 
+    align-self: flex-start;
+    padding: 0.3rem 1rem;
+    margin-left: -5%;
+    margin-bottom: 1%;
+    margin-top: 3.5rem;
+}
+
+.middle-design #name{
+    font-family: "Arboria-Bold";
+    font-weight: bold;
+    text-align: center;
+    font-size: 6rem;
+    color: #3f3e3b;
+    margin: 0rem;
+
+    align-content: center;
+    margin-top: -0.5%;
+}
+
+.middle-design #face{
+    max-width: 40%;
+    height: auto;
+    width: clamp(300px, 35vw, 500px);
+    display: block;
+}
+
+.footer{
+    /* border: solid 2px black; */
+    display: flex;
+    align-items: center;    
+    align-self: center;
+    justify-self: center;
+    gap: 2rem;   
+
+    padding: 0.5%;
+    max-width: 100%;
+}
+
+.footer .line {
+    flex: 1;
+    min-width: 0;
+}
+
+.circle-icon-wrapper {
+    position: relative;   
+    display: inline-block;
+}
+
+.circle-icon-wrapper .circle {
+    display: block;
+}
+
+.circle-icon-wrapper i.ph {
+    position: absolute;    
+    top: 50%;              
+    left: 50%;            
+    transform: translate(-50%, -50%); 
+    font-size: 1.2rem;     
+    color: #3f3e3b;         
+}
+
+
+@media (max-width: 1280px) {
+    .hero-page #hello{
+        align-self: center;
+    }
+}
+@media (max-width: 1700px){
+    .background{
+        visibility: hidden;
+    }
+}
+@media (max-width: 1150px) {
+    .middle-design #hello{
+        display: none;
+    }
+        .middle-design #face{
+        display: none;
+    }
+        .middle-design #name{
+        display: none;
+    }
+    .middle-design #name-logo{
+        display: unset;
+        /* padding: 5rem; */
+    }
+}
